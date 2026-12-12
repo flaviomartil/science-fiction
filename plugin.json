@@ -1,0 +1,30 @@
+{
+  "name": "science-fiction",
+  "displayName": "Science Fiction",
+  "version": "0.1.0",
+  "description": "Turn a strange connection into a testable hypothesis. Neurosymbolic hypothesis synthesis, Pearl back-door confounder hunting, and SHA-256 preregistered confirmatory testing.",
+  "author": {
+    "name": "Himanshu Tripathi",
+    "url": "https://github.com/himanshu5trpth"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/himanshu5trpth/science-fiction",
+  "keywords": [
+    "neurosymbolic-ai",
+    "hypothesis-generation",
+    "causal-inference",
+    "preregistration",
+    "experimental-design",
+    "mcp"
+  ],
+  "skills": [
+    "skills/scifi",
+    "skills/science-fiction"
+  ],
+  "mcpServers": {
+    "science-fiction": {
+      "command": "python",
+      "args": ["-m", "science_fiction.cli", "mcp"]
+    }
+  }
+}

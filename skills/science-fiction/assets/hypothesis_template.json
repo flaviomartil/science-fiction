@@ -1,0 +1,9 @@
+{
+  "intervention": "espresso_shots",
+  "mechanism": "adenosine_receptor_blockade_and_alertness",
+  "outcome": "bug_free_commits",
+  "alpha": 0.05,
+  "power_target": 0.80,
+  "mde": 0.25,
+  "seed": 2026
+}

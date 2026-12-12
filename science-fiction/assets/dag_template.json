@@ -1,0 +1,6 @@
+{
+  "dag_id": "DAG-CHRONO-ESPRESSO",
+  "treatment": "espresso_shots",
+  "outcome": "bug_free_commits",
+  "nodes": ["deadline_pressure", "sleep_debt", "espresso_shots", "bug_free_commits", "late_night_slack_pings"]
+}

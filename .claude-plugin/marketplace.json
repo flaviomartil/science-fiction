@@ -1,0 +1,17 @@
+{
+  "name": "science-fiction-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi",
+    "url": "https://github.com/himanshu5trpth"
+  },
+  "plugins": [
+    {
+      "name": "science-fiction",
+      "source": "./",
+      "description": "Turn a strange connection into a testable hypothesis.",
+      "version": "0.1.0",
+      "category": "science",
+      "tags": ["causal-inference", "hypothesis-generation", "preregistration", "mcp"]
+    }
+  ]
+}
